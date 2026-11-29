@@ -1,0 +1,10 @@
+[build]
+  base = "Project1"
+  command = "npm install && npm run build"
+  publish = "dist"
+
+# Single-page app: send all routes to index.html so React Router handles them
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
